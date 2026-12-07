@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>차유안 CHA YUAN — DIMA K-POP Artist</title>
+<meta name="description" content="동아방송예술대학교 K-POP과 아티스트 차유안. Vocal · Dance · Rap · Producing 올라운더.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+KR:wght@300;500;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0a0f; --ink:#f4f1ea; --dim:#8c8796; --hot:#ff3d7f; --lime:#d4ff3a; --line:#26232e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  /* nav */
+  nav{position:fixed;inset:0 0 auto 0;z-index:10;mix-blend-mode:difference}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+  .logo{font-family:'Anton',sans-serif;font-size:22px;letter-spacing:.08em}
+  nav ul{display:flex;gap:28px;list-style:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+  nav ul a:hover{color:var(--lime)}
+
+  /* hero */
+  .hero{min-height:100vh;position:relative;display:flex;align-items:flex-end;padding-bottom:9vh;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-20%;background:
+      radial-gradient(40% 35% at 75% 30%, rgba(255,61,127,.35), transparent 70%),
+      radial-gradient(30% 30% at 20% 75%, rgba(212,255,58,.14), transparent 70%);
+    animation:drift 14s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translate(-4%,3%) scale(1.08)}}
+  .big{font-family:'Anton',sans-serif;font-size:clamp(96px,22vw,330px);line-height:.82;letter-spacing:-.01em;position:relative}
+  .big span{display:block}
+  .big .out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+  .hero-meta{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:36px;flex-wrap:wrap}
+  .kr{font-size:clamp(28px,4vw,48px);font-weight:900;letter-spacing:.02em}
+  .kr small{display:block;font-size:14px;font-weight:300;color:var(--dim);letter-spacing:.2em;margin-top:4px}
+  .tags{display:flex;gap:10px;flex-wrap:wrap}
+  .tag{border:1px solid var(--ink);border-radius:999px;padding:6px 16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  .tag.on{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:500}
+
+  /* marquee */
+  .marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--hot);color:var(--bg)}
+  .marquee div{display:inline-block;font-family:'Anton',sans-serif;font-size:28px;letter-spacing:.06em;animation:roll 22s linear infinite}
+  @keyframes roll{to{transform:translateX(-50%)}}
+
+  section{padding:130px 0}
+  .label{font-size:12px;letter-spacing:.3em;color:var(--hot);text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:12px}
+  .label::before{content:"";width:28px;height:1px;background:var(--hot)}
+  h2{font-family:'Anton',sans-serif;font-size:clamp(48px,7vw,96px);line-height:.95;margin-bottom:48px}
+
+  /* about */
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}
+  .lead{font-size:clamp(20px,2.2vw,28px);font-weight:500;line-height:1.55}
+  .lead em{font-style:normal;color:var(--lime)}
+  dl{display:grid;grid-template-columns:110px 1fr;border-top:1px solid var(--line)}
+  dt,dd{padding:18px 0;border-bottom:1px solid var(--line);font-size:15px}
+  dt{color:var(--dim);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding-top:21px}
+
+  /* skills */
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .skill{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 28px 48px;transition:background .35s,color .35s}
+  .skill:hover{background:var(--ink);color:var(--bg)}
+  .skill .n{font-family:'Anton',sans-serif;font-size:14px;color:var(--hot)}
+  .skill h3{font-family:'Anton',sans-serif;font-size:44px;font-weight:400;margin:28px 0 10px;letter-spacing:.02em}
+  .skill p{font-size:14px;color:inherit;opacity:.75}
+
+  /* stage */
+  .stage-card{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
+  .video{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .stage-info .song{font-family:'Anton',sans-serif;font-size:120px;line-height:.9;color:var(--lime)}
+  .stage-info p{color:var(--dim);margin-top:18px;font-size:15px}
+  .stage-info p b{color:var(--ink);font-weight:500}
+  .btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;border:1px solid var(--ink);padding:14px 26px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;transition:.3s}
+  .btn:hover{background:var(--hot);border-color:var(--hot);color:var(--bg)}
+
+  /* contact */
+  .contact{text-align:center;border-top:1px solid var(--line)}
+  .contact h2{margin-bottom:24px}
+  .contact p{color:var(--dim)}
+  footer{border-top:1px solid var(--line);padding:28px 0;font-size:12px;color:var(--dim)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease,transform 1s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:860px){
+    nav ul{display:none}
+    .about-grid,.stage-card{grid-template-columns:1fr;gap:40px}
+    .skills{grid-template-columns:1fr 1fr}
+    .stage-info .song{font-size:84px}
+    section{padding:90px 0}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">CHA YUAN</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#stage">Stage</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="wrap" style="width:100%">
+    <h1 class="big"><span>CHA</span><span class="out">YUAN</span></h1>
+    <div class="hero-meta">
+      <div class="kr">차유안<small>DIMA K-POP · ARTIST</small></div>
+      <div class="tags">
+        <span class="tag on">Allrounder</span><span class="tag">Vocal</span><span class="tag">Dance</span><span class="tag">Rap</span><span class="tag">Producing</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>
+  VOCAL ✦ DANCE ✦ RAP ✦ PRODUCING ✦ ALLROUNDER ✦ DIMA K-POP ✦ VOCAL ✦ DANCE ✦ RAP ✦ PRODUCING ✦ ALLROUNDER ✦ DIMA K-POP ✦&nbsp;
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="label">About</div>
+  <h2 class="reveal">ONE STAGE,<br>EVERY ROLE.</h2>
+  <div class="about-grid">
+    <p class="lead reveal">동아방송예술대학교 K-POP과에서 무대를 만들어 가고 있는 아티스트 차유안.
+      노래와 춤, 랩, 프로듀싱까지 <em>무대의 모든 역할</em>을 직접 소화하는 올라운더를 지향합니다.</p>
+    <dl class="reveal">
+      <dt>Name</dt><dd>차유안 (CHA YUAN)</dd>
+      <dt>School</dt><dd>동아방송예술대학교 (DIMA)</dd>
+      <dt>Major</dt><dd>K-POP과</dd>
+      <dt>Position</dt><dd>Vocal · Dance · Rap · Producing</dd>
+      <dt>Stage</dt><dd>2024-2 K-POP과 기말콘서트</dd>
+    </dl>
+  </div>
+</div></section>
+
+<section id="skills" style="padding-top:0"><div class="wrap">
+  <div class="label">Skills</div>
+  <h2 class="reveal">4 WAYS<br>TO SHINE.</h2>
+  <div class="skills reveal">
+    <div class="skill"><span class="n">01</span><h3>VOCAL</h3><p>곡의 감정을 목소리로 전하는 보컬</p></div>
+    <div class="skill"><span class="n">02</span><h3>DANCE</h3><p>무대를 채우는 퍼포먼스와 안무</p></div>
+    <div class="skill"><span class="n">03</span><h3>RAP</h3><p>리듬 위에서 만드는 자기만의 플로우</p></div>
+    <div class="skill"><span class="n">04</span><h3>PRODUCE</h3><p>곡과 무대를 스스로 설계하는 프로듀싱</p></div>
+  </div>
+</div></section>
+
+<section id="stage" style="padding-top:0"><div class="wrap">
+  <div class="label">Stage</div>
+  <h2 class="reveal">ON STAGE.</h2>
+  <div class="stage-card">
+    <div class="video reveal">
+      <iframe src="https://www.youtube-nocookie.com/embed/7ATFKXZiSRQ" title="[DIMA K-POP] UP | 차유안" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="stage-info reveal">
+      <div class="song">UP</div>
+      <p><b>[DIMA K-POP] UP</b><br>2024-2 동아방송예술대학교 K-POP과 기말콘서트<br>Artist / 차유안</p>
+      <a class="btn" href="https://www.youtube.com/watch?v=7ATFKXZiSRQ" target="_blank" rel="noopener">YouTube에서 보기 ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="label" style="justify-content:center">Contact</div>
+  <h2 class="reveal">NEXT STAGE<br>IS COMING.</h2>
+  <p class="reveal">새로운 무대와 소식은 이곳에서 업데이트됩니다.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 CHA YUAN</span>
+  <span>공개된 공연 정보를 바탕으로 제작한 페이지입니다.</span>
+</div></footer>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
