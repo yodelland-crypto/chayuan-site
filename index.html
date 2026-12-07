@@ -82,6 +82,14 @@
   .contact{text-align:center;border-top:1px solid var(--line)}
   .contact h2{margin-bottom:24px}
   .contact p{color:var(--dim)}
+  .socials{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-top:40px}
+  .social{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:240px;border:1px solid var(--line);padding:24px 28px;text-align:left;transition:.3s}
+  .social small{font-size:11px;letter-spacing:.25em;color:var(--dim);text-transform:uppercase}
+  .social strong{font-family:'Anton',sans-serif;font-size:30px;font-weight:400;letter-spacing:.03em}
+  .social:hover{border-color:var(--lime);background:var(--lime);color:var(--bg)}
+  .social:hover small{color:var(--bg)}
+  .hero-sns{display:flex;gap:18px;font-size:13px;letter-spacing:.14em;margin-top:14px}
+  .hero-sns a{border-bottom:1px solid var(--dim)} .hero-sns a:hover{color:var(--lime);border-color:var(--lime)}
   footer{border-top:1px solid var(--line);padding:28px 0;font-size:12px;color:var(--dim)}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
@@ -109,7 +117,8 @@
   <div class="wrap" style="width:100%">
     <h1 class="big"><span>CHA</span><span class="out">YUAN</span></h1>
     <div class="hero-meta">
-      <div class="kr">차유안<small>DIMA K-POP · ARTIST</small></div>
+      <div class="kr">차유안<small>DIMA K-POP · ARTIST</small>
+        <div class="hero-sns"><a href="https://www.instagram.com/chaxyuan/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="https://www.youtube.com/@UAN_PLI" target="_blank" rel="noopener">YOUTUBE ↗</a></div></div>
       <div class="tags">
         <span class="tag on">Allrounder</span><span class="tag">Vocal</span><span class="tag">Dance</span><span class="tag">Rap</span><span class="tag">Producing</span>
       </div>
@@ -133,6 +142,8 @@
       <dt>Major</dt><dd>K-POP과</dd>
       <dt>Position</dt><dd>Vocal · Dance · Rap · Producing</dd>
       <dt>Stage</dt><dd>2024-2 K-POP과 기말콘서트</dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/chaxyuan/" target="_blank" rel="noopener">@chaxyuan ↗</a></dd>
+      <dt>YouTube</dt><dd><a href="https://www.youtube.com/@UAN_PLI" target="_blank" rel="noopener">@UAN_PLI ↗</a></dd>
     </dl>
   </div>
 </div></section>
@@ -167,7 +178,11 @@
 <section class="contact" id="contact"><div class="wrap">
   <div class="label" style="justify-content:center">Contact</div>
   <h2 class="reveal">NEXT STAGE<br>IS COMING.</h2>
-  <p class="reveal">새로운 무대와 소식은 이곳에서 업데이트됩니다.</p>
+  <p class="reveal">새로운 무대와 소식은 SNS에서 가장 먼저 만나보세요.</p>
+  <div class="socials reveal">
+    <a class="social" href="https://www.instagram.com/chaxyuan/" target="_blank" rel="noopener"><small>Instagram</small><strong>@CHAXYUAN</strong></a>
+    <a class="social" href="https://www.youtube.com/@UAN_PLI" target="_blank" rel="noopener"><small>YouTube</small><strong>@UAN_PLI</strong></a>
+  </div>
 </div></section>
 
 <footer><div class="wrap">
